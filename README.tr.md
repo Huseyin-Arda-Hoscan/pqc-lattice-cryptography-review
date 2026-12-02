@@ -56,4 +56,7 @@ Bu çalışma; klasik açık anahtarlı kriptosistemlerin (RSA, Diffie-Hellman, 
 
 ## 📄 Lisans
 
-Bu çalışma [Creative Commons Atıf 4.0 Uluslararası Lisansı (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.tr) ile lisanslanmıştır.
+[![Lisans: CC BY-NC-ND 4.0](https://img.shields.io/badge/Lisans-CC_BY--NC--ND_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.tr)
+Bu çalışma [Creative Commons Atıf-GayriTicari-Türetilemez 4.0 Uluslararası Lisansı (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.tr) ile lisanslanmıştır.
+
+  
