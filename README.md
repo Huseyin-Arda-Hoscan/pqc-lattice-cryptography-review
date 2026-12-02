@@ -8,7 +8,7 @@
 
 A comprehensive mathematical and architectural review examining the vulnerability of classical public-key infrastructure (RSA, Diffie-Hellman, ECC) against quantum computers and detailing the mathematical foundations, performance evolution, and standardization of lattice-based post-quantum cryptography.
 
-📄 **[Download Full Technical Report (PDF - Turkish)](docs/Kuantum_Sonrasi_Kriptografi_ve_Kafes_Tabanli_Kriptosistemler_Rapor.pdf)**
+📄 **[Download Full Technical Report (PDF - Turkish)](Kuantum_Sonrasi_Kriptografi_ve_Kafes_Tabanli_Kriptosistemler_Rapor_TR.pdf)**
 
 ---
 
