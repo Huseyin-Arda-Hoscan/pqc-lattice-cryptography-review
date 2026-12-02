@@ -50,12 +50,24 @@ A comprehensive mathematical and architectural review examining the vulnerabilit
 
 ## 📁 Repository Structure
 
+```text
 pqc-lattice-cryptography-review/
-pqc-lattice-cryptography-review/
-├── README.md                  # English overview and architectural summary
-├── README.tr.md               # Turkish overview and architectural summary
-├── docs/                      # Full 20-page PDF technical report
-└── images/                    # High-resolution mathematical & protocol diagrams
+├── README.md                                                                 # English overview and architectural summary
+├── README.tr.md                                                              # Turkish overview and architectural summary
+└── Kuantum_Sonrasi_Kriptografi_ve_Kafes_Tabanli_Kriptosistemler_Rapor_TR.pdf # Full 20-page PDF technical report
+```
+
+---
+
+## 👤 Author & Academic Context
+
+* **Author:** Hüseyin Arda Hoşcan
+* **Program:** M.Sc. in Cybersecurity, Institute of Graduate Studies — Istanbul University-Cerrahpaşa
+* **Course:** SBRG7000 – Cryptography (November 2026)
+
+## 📄 License
+
+This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 ## 📄 Lisans
 
