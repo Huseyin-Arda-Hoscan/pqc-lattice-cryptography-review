@@ -69,8 +69,4 @@ pqc-lattice-cryptography-review/
 
 This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-## 📄 Lisans
-
-Bu çalışma [Creative Commons Atıf 4.0 Uluslararası Lisansı (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.tr) ile lisanslanmıştır.
-
 
